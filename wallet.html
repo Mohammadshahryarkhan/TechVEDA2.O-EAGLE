@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EagleGrid - Wallet</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+    }
+
+    header {
+      background: #0a2540;
+      color: white;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    /* Wallet Card */
+    .wallet-card {
+      background: linear-gradient(135deg, #1abc9c, #16a085);
+      color: white;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .wallet-card h3 {
+      margin: 0;
+      font-size: 16px;
+      opacity: 0.8;
+    }
+
+    .balance {
+      font-size: 36px;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .add-btn {
+      background: white;
+      color: #16a085;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Transactions */
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    .transaction {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .info {
+      max-width: 70%;
+    }
+
+    .info p {
+      margin: 4px 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .amount {
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .credit {
+      color: green;
+    }
+
+    .debit {
+      color: red;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  🦅 EagleGrid - Wallet
+</header>
+
+<div class="container">
+
+  <!-- Wallet Balance -->
+  <div class="wallet-card">
+    <h3>Available Balance</h3>
+    <div class="balance">₹1,250</div>
+    <button class="add-btn">+ Add Money</button>
+  </div>
+
+  <!-- Transactions -->
+  <h2>Recent Transactions</h2>
+
+  <div class="transaction">
+    <div class="info">
+      <strong>Charging - Koramangala</strong>
+      <p>Today, 10:30 AM</p>
+    </div>
+    <div class="amount debit">- ₹250</div>
+  </div>
+
+  <div class="transaction">
+    <div class="info">
+      <strong>Wallet Recharge</strong>
+      <p>Yesterday, 5:00 PM</p>
+    </div>
+    <div class="amount credit">+ ₹500</div>
+  </div>
+
+  <div class="transaction">
+    <div class="info">
+      <strong>Charging - Indiranagar</strong>
+      <p>2 May, 3:00 PM</p>
+    </div>
+    <div class="amount debit">- ₹300</div>
+  </div>
+
+</div>
+
+</body>
+</html>

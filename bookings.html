@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EagleGrid - My Bookings</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #0a2540;
+      color: white;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px 40px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .booking-card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .details {
+      max-width: 70%;
+    }
+
+    .details h3 {
+      margin: 0 0 8px;
+    }
+
+    .details p {
+      margin: 4px 0;
+      color: #555;
+    }
+
+    .status {
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 8px;
+    }
+
+    .confirmed {
+      background: #d4f8e8;
+      color: #0a8f5c;
+    }
+
+    .pending {
+      background: #fff4cc;
+      color: #b38b00;
+    }
+
+    .completed {
+      background: #e0e0e0;
+      color: #555;
+    }
+
+    .actions button {
+      padding: 8px 14px;
+      margin-left: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .view-btn {
+      background: #007bff;
+      color: white;
+    }
+
+    .cancel-btn {
+      background: #ff4d4d;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  🦅 EagleGrid - My Bookings
+</header>
+
+<div class="container">
+
+  <h2>Your Charging Sessions</h2>
+
+  <!-- Booking 1 -->
+  <div class="booking-card">
+    <div class="details">
+      <h3>Koramangala EV Charger</h3>
+      <p>📍 1.2 km away</p>
+      <p>🕒 Today, 10:00 AM - 12:00 PM</p>
+      <p>💰 ₹256</p>
+      <span class="status confirmed">Confirmed</span>
+    </div>
+    <div class="actions">
+      <button class="view-btn">View</button>
+      <button class="cancel-btn">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Booking 2 -->
+  <div class="booking-card">
+    <div class="details">
+      <h3>Indiranagar Charging Point</h3>
+      <p>📍 2.3 km away</p>
+      <p>🕒 Tomorrow, 2:00 PM - 4:00 PM</p>
+      <p>💰 ₹300</p>
+      <span class="status pending">Pending</span>
+    </div>
+    <div class="actions">
+      <button class="view-btn">View</button>
+      <button class="cancel-btn">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Booking 3 -->
+  <div class="booking-card">
+    <div class="details">
+      <h3>Whitefield Fast Charger</h3>
+      <p>📍 5 km away</p>
+      <p>🕒 Yesterday, 6:00 PM - 8:00 PM</p>
+      <p>💰 ₹220</p>
+      <span class="status completed">Completed</span>
+    </div>
+    <div class="actions">
+      <button class="view-btn">View</button>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

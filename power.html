@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EV Charging Cost Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .container {
+      background: white;
+      padding: 20px;
+      width: 320px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input, button {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background: #28a745;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #218838;
+    }
+
+    .result {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>⚡ EV Charging Cost Calculator</h2>
+
+    <!-- Units consumed -->
+    <input type="number" id="units" placeholder="Units Consumed (kWh)" required>
+
+    <!-- Electricity rate -->
+    <input type="number" id="rate" placeholder="Cost per Unit (₹/kWh)" required>
+
+    <!-- Optional charging time -->
+    <input type="number" id="hours" placeholder="Charging Time (hours)">
+
+    <button onclick="calculateCost()">Calculate Cost</button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script>
+    function calculateCost() {
+      let units = document.getElementById("units").value;
+      let rate = document.getElementById("rate").value;
+      let hours = document.getElementById("hours").value;
+
+      if (units === "" || rate === "") {
+        document.getElementById("result").innerHTML = "⚠️ Please enter required fields";
+        return;
+      }
+
+      let cost = units * rate;
+
+      let output = "Total Cost: ₹" + cost.toFixed(2);
+
+      if (hours) {
+        let costPerHour = cost / hours;
+        output += "<br>Cost per Hour: ₹" + costPerHour.toFixed(2);
+      }
+
+      document.getElementById("result").innerHTML = output;
+    }
+  </script>
+
+</body>
+</html>

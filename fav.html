@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EagleGrid - Favourites</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+    }
+
+    header {
+      background: #0a2540;
+      color: white;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .fav-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .details {
+      max-width: 65%;
+    }
+
+    .details h3 {
+      margin: 0 0 8px;
+    }
+
+    .details p {
+      margin: 4px 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .rating {
+      color: #ffb400;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    .actions button {
+      padding: 8px 12px;
+      margin-left: 8px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .book-btn {
+      background: #16a085;
+      color: white;
+    }
+
+    .remove-btn {
+      background: #ff4d4d;
+      color: white;
+    }
+
+    .empty {
+      text-align: center;
+      color: #777;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  ⭐ EagleGrid - Favourites
+</header>
+
+<div class="container">
+
+  <h2>Your Saved Chargers</h2>
+
+  <!-- Favourite 1 -->
+  <div class="fav-card">
+    <div class="details">
+      <h3>Koramangala Fast Charger</h3>
+      <p>📍 1st Block, Koramangala</p>
+      <p>⚡ CCS | ₹20/kWh</p>
+      <p class="rating">⭐ 4.5</p>
+    </div>
+    <div class="actions">
+      <button class="book-btn">Book</button>
+      <button class="remove-btn">Remove</button>
+    </div>
+  </div>
+
+  <!-- Favourite 2 -->
+  <div class="fav-card">
+    <div class="details">
+      <h3>Indiranagar Home Charger</h3>
+      <p>📍 Indiranagar</p>
+      <p>⚡ Type 2 | ₹18/kWh</p>
+      <p class="rating">⭐ 4.2</p>
+    </div>
+    <div class="actions">
+      <button class="book-btn">Book</button>
+      <button class="remove-btn">Remove</button>
+    </div>
+  </div>
+
+  <!-- Favourite 3 -->
+  <div class="fav-card">
+    <div class="details">
+      <h3>Whitefield EV Point</h3>
+      <p>📍 Whitefield</p>
+      <p>⚡ Type 2 | ₹22/kWh</p>
+      <p class="rating">⭐ 4.7</p>
+    </div>
+    <div class="actions">
+      <button class="book-btn">Book</button>
+      <button class="remove-btn">Remove</button>
+    </div>
+  </div>
+
+  <!-- Empty State (optional) -->
+  <!--
+  <div class="empty">
+    <h3>No favourites yet</h3>
+    <p>Start saving chargers for quick access ⚡</p>
+  </div>
+  -->
+
+</div>
+
+</body>
+</html>
